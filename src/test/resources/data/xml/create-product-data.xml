@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<product>
+    <productName>Gaming Laptop</productName>
+    <productDescription>High-end gaming laptop with RTX 3080 GPU and 32GB RAM</productDescription>
+    <price>2499.99</price>
+    <quantity>50</quantity>
+    <category>Electronics</category>
+    <imageUrl>http://example.com/gaming-laptop.jpg</imageUrl>
+    <sku>GLAP123</sku>
+</product>

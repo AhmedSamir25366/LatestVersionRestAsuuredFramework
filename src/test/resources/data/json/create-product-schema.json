@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "productName": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The name of the product"
+    },
+    "productDescription": {
+      "type": "string",
+      "minLength": 1,
+      "description": "A detailed description of the product"
+    },
+    "price": {
+      "type": "number",
+      "minimum": 0,
+      "description": "The price of the product in USD"
+    },
+    "quantity": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The quantity of the product available"
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The category to which the product belongs"
+    },
+    "imageUrl": {
+      "type": "string",
+      "format": "uri",
+      "description": "The URL of the product image"
+    },
+    "sku": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The SKU (Stock Keeping Unit) of the product"
+    }
+  },
+  "required": [
+    "productName",
+    "productDescription",
+    "price",
+    "quantity",
+    "category",
+    "imageUrl",
+    "sku"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="API Test Suite" parallel="tests" thread-count="2">
+
+    <!-- Global Parameters for the Suite -->
+    <parameter name="env" value="dev"/>
+    <parameter name="apiVersion" value="v1"/>
+    <parameter name="logLevel" value="INFO"/>
+    <parameter name="featureEnableNewFeature" value="true"/>
+    <parameter name="featureEnableOldFeature" value="false"/>
+
+    <!-- Retry Configuration Parameters -->
+    <parameter name="retryCount" value="3"/>
+    <parameter name="retryDelay" value="2000"/>
+
+    <!-- Define the test suite and its included tests -->
+    <test name="Authentication API Tests">
+        <groups>
+            <run>
+                <include name="loginAdmin"/>
+                <include name="registerAdmin"/>
+                <include name="loginCustomer"/>
+                <include name="registerCustomer"/>
+            </run>
+        </groups>
+
+        <classes>
+
+            <!-- Register Admin Test -->
+            <class name="tests.auth.admin.RegisterAdminTest">
+                <methods>
+                    <include name="testRegisterAdmin_SuccessfulRegistration"/>
+                </methods>
+            </class>
+
+            <!-- Login Admin Test -->
+            <class name="tests.auth.admin.LoginAdminTest">
+                <methods>
+                    <include name="testLogin_SuccessfulLogin"/>
+                </methods>
+            </class>
+
+            <!-- Register Customer Test -->
+            <class name="tests.auth.customer.RegisterCustomerTest">
+                <methods>
+                    <include name="testRegisterCustomer_SuccessfulRegistration"/>
+                </methods>
+            </class>
+
+            <!-- Login Customer Test -->
+            <class name="tests.auth.customer.LoginCustomerTest">
+                <methods>
+                    <include name="testLogin_SuccessfulLogin"/>
+                </methods>
+            </class>
+
+        </classes>
+    </test>
+
+
+</suite>

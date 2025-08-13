@@ -1,0 +1,9 @@
+{
+  "productName": "Gaming Laptop",
+  "productDescription": "High-end gaming laptop with RTX 3080 GPU and 32GB RAM",
+  "price": 2499.99,
+  "quantity": 50,
+  "category": "Electronics",
+  "imageUrl": "http://example.com/gaming-laptop.jpg",
+  "sku": "GLAP123"
+}

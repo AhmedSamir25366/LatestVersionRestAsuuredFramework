@@ -1,0 +1,9 @@
+{
+  "productName": "Updated Gaming Laptop",
+  "productDescription": "Updated high-end gaming laptop with RTX 3090 GPU, 64GB RAM, and 1TB SSD",
+  "price": 2999.99,
+  "quantity": 30,
+  "category": "Electronics",
+  "imageUrl": "http://example.com/updated-gaming-laptop.jpg",
+  "sku": "GLAP124"
+}

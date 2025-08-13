@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<product>
+    <productName>Ultra Gaming Monitor</productName>
+    <productDescription>32-inch 4K UHD monitor with 144Hz refresh rate and FreeSync support</productDescription>
+    <price>799.99</price>
+    <quantity>30</quantity>
+    <category>Electronics</category>
+    <imageUrl>http://example.com/ultra-gaming-monitor.jpg</imageUrl>
+    <sku>UGM456</sku>
+</product>
